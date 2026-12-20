@@ -13,8 +13,8 @@ export default function Home() {
       <Hero />
       <Features />
       <LiveChangelog />
-      <FAQ />
       <PartnerBanner />
+      <FAQ />
       <Footer />
     </main>
   );

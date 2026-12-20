@@ -1,10 +1,7 @@
 export default function PartnerBanner() {
   return (
-    <section className="py-12 px-6">
+    <section className="pt-4 pb-2 px-6">
       <div className="max-w-4xl mx-auto">
-        <p className="text-[11px] uppercase tracking-wider text-zinc-500 text-center mb-3">
-          Partner projektu
-        </p>
         <a
           href="https://vertexhost.pl/?utm_source=flowflix&utm_medium=banner"
           target="_blank"

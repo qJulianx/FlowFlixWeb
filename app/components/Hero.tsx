@@ -63,6 +63,20 @@ export default function Hero() {
                 </span>
             </div>
           </div>
+
+          <a
+            href="https://vertexhost.pl/?utm_source=flowflix&utm_medium=hero_banner"
+            target="_blank"
+            rel="sponsored nofollow noopener noreferrer"
+            aria-label="VertexHost.pl - serwery Minecraft i boty Discord na AMD Ryzen 9 9950X"
+            className="mt-8 block max-w-lg rounded-2xl overflow-hidden transition-opacity hover:opacity-95"
+          >
+            <img
+              src="/vertexhost-hero-banner.webp"
+              alt="VertexHost.pl - serwery Minecraft, boty Discord i bazy danych na AMD Ryzen 9 9950X"
+              className="w-full h-auto block"
+            />
+          </a>
         </motion.div>
 
         {/* Phone Mockup */}
