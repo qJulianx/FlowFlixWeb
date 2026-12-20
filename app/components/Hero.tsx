@@ -35,48 +35,50 @@ export default function Hero() {
             Agregator treści nowej generacji. Wszystkie Twoje ulubione filmy i seriale w jednej, pięknej aplikacji. Bez reklam, bez opłat, pełna wolność.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-5 sm:gap-4">
-            <Link href="/android" className="group w-full sm:w-auto">
-               <motion.button
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
-                className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3 lg:px-8 lg:py-4 bg-white text-black rounded-2xl font-bold text-base lg:text-lg shadow-[0_0_20px_-5px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_-5px_rgba(255,255,255,0.5)] transition-all"
-               >
-                <Smartphone size={20} className="lg:w-6 lg:h-6" />
-                Pobierz na Androida
-               </motion.button>
-            </Link>
+          <div className="flex flex-col w-full sm:inline-flex sm:w-auto">
+            <div className="flex flex-col sm:flex-row gap-5 sm:gap-4">
+              <Link href="/android" className="group w-full sm:w-auto">
+                 <motion.button
+                  whileHover={{ scale: 1.02 }}
+                  whileTap={{ scale: 0.98 }}
+                  className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3 lg:px-8 lg:py-4 bg-white text-black rounded-2xl font-bold text-base lg:text-lg shadow-[0_0_20px_-5px_rgba(255,255,255,0.3)] hover:shadow-[0_0_30px_-5px_rgba(255,255,255,0.5)] transition-all"
+                 >
+                  <Smartphone size={20} className="lg:w-6 lg:h-6" />
+                  Pobierz na Androida
+                 </motion.button>
+              </Link>
 
-            <div className="relative group w-full sm:w-auto">
-                <Link href="/windows" className="w-full sm:w-auto">
-                   <motion.button
-                    whileHover={{ scale: 1.02 }}
-                    whileTap={{ scale: 0.98 }}
-                    className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3 lg:px-8 lg:py-4 bg-zinc-900/80 text-white border border-white/10 rounded-2xl font-bold text-base lg:text-lg backdrop-blur-md hover:bg-zinc-800 transition-all shadow-[0_0_20px_-5px_rgba(255,255,255,0.05)] hover:shadow-[0_0_30px_-5px_rgba(255,255,255,0.1)]"
-                   >
-                    <Monitor size={20} className="lg:w-6 lg:h-6" />
-                    Pobierz na Windows
-                   </motion.button>
-                </Link>
-                <span className="absolute -top-2 lg:-top-3 right-2 bg-emerald-500 text-white text-[10px] px-2 py-0.5 rounded-full border border-white/5 pointer-events-none">
-                    Nowe
-                </span>
+              <div className="relative group w-full sm:w-auto">
+                  <Link href="/windows" className="w-full sm:w-auto">
+                     <motion.button
+                      whileHover={{ scale: 1.02 }}
+                      whileTap={{ scale: 0.98 }}
+                      className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-3 lg:px-8 lg:py-4 bg-zinc-900/80 text-white border border-white/10 rounded-2xl font-bold text-base lg:text-lg backdrop-blur-md hover:bg-zinc-800 transition-all shadow-[0_0_20px_-5px_rgba(255,255,255,0.05)] hover:shadow-[0_0_30px_-5px_rgba(255,255,255,0.1)]"
+                     >
+                      <Monitor size={20} className="lg:w-6 lg:h-6" />
+                      Pobierz na Windows
+                     </motion.button>
+                  </Link>
+                  <span className="absolute -top-2 lg:-top-3 right-2 bg-emerald-500 text-white text-[10px] px-2 py-0.5 rounded-full border border-white/5 pointer-events-none">
+                      Nowe
+                  </span>
+              </div>
             </div>
-          </div>
 
-          <a
-            href="https://vertexhost.pl/?utm_source=flowflix&utm_medium=hero_banner"
-            target="_blank"
-            rel="sponsored nofollow noopener noreferrer"
-            aria-label="VertexHost.pl - serwery Minecraft i boty Discord na AMD Ryzen 9 9950X"
-            className="mt-8 block max-w-lg rounded-2xl overflow-hidden transition-opacity hover:opacity-95"
-          >
-            <img
-              src="/vertexhost-hero-banner.webp"
-              alt="VertexHost.pl - serwery Minecraft, boty Discord i bazy danych na AMD Ryzen 9 9950X"
-              className="w-full h-auto block"
-            />
-          </a>
+            <a
+              href="https://vertexhost.pl/?utm_source=flowflix&utm_medium=hero_banner"
+              target="_blank"
+              rel="sponsored nofollow noopener noreferrer"
+              aria-label="VertexHost.pl - serwery Minecraft i boty Discord na AMD Ryzen 9 9950X"
+              className="mt-8 block w-full rounded-2xl overflow-hidden transition-opacity hover:opacity-95"
+            >
+              <img
+                src="/vertexhost-hero-banner.webp"
+                alt="VertexHost.pl - serwery Minecraft, boty Discord i bazy danych na AMD Ryzen 9 9950X"
+                className="w-full h-auto block"
+              />
+            </a>
+          </div>
         </motion.div>
 
         {/* Phone Mockup */}
