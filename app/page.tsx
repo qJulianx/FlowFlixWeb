@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Features from "./components/Features";
 import LiveChangelog from "./components/LiveChangelog";
 import FAQ from "./components/FAQ";
+import PartnerBanner from "./components/PartnerBanner";
 import Footer from "./components/Footer";
 
 export default function Home() {
@@ -13,6 +14,7 @@ export default function Home() {
       <Features />
       <LiveChangelog />
       <FAQ />
+      <PartnerBanner />
       <Footer />
     </main>
   );
